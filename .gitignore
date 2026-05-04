@@ -1,0 +1,5 @@
+venv/
+__pycache__/
+*.pth
+my_dataset/
+.DS_Store
